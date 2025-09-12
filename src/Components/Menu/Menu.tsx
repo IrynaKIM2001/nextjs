@@ -7,14 +7,12 @@ export const Menu = () => {
                 <Link href="/">Home</Link>
             </li>
             <li>
-                <Link href="/users">Users</Link>
+                <Link href="/cars">Cars</Link>
             </li>
             <li>
-                <Link href="/posts">Posts</Link>
+                <Link href="/cars/form">Form</Link>
             </li>
-            <li>
-                <Link href="/comments">Comments</Link>
-            </li>
+            <hr/>
         </ul>
     );
 };
